@@ -1,4 +1,6 @@
-# Individuaalne töö | Roll B: Turundus ja müügikanalid
+# Week 5 - Power BI dashboard 
+
+Roll B: Turundus ja müügikanalid
 
 ## Töö eesmärk
 
