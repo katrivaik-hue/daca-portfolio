@@ -8,13 +8,6 @@ Roll B: Turundus ja müügikanalid
 
 Analüüsida UrbanStyle'i müügikanaleid ja klientide registreerumisi Power BI abil. Eesmärk oli luua interaktiivne juhtimislaud, mis annab ülevaate olulisematest ärinäitajatest ning aitab teha andmepõhiseid otsuseid.
 
-## Kasutatud tööriistad
-
-- Supabase (PostgreSQL) – andmeallikas ja andmete ettevalmistamine
-- Power BI Desktop – andmemudeli loomine, DAX-arvutused ja visualiseerimine
-- Power Query – andmete importimine
-- GitHub – töö dokumenteerimine ja portfoolio
-
 ## Andmete ettevalmistamine ja modelleerimine
 
 Power BI-sse imporditi viis Supabase'i tabelit:
