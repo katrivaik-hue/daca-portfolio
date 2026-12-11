@@ -1,7 +1,7 @@
 # Week 4 – SQL agregatsioonid
 ## Minu roll
 
-Minu roll grupitöös oli Roll C: inventuuristatistika.
+Roll C: inventuuristatistika.
 
 Analüüsisin:
 
