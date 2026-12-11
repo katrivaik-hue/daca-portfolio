@@ -4,7 +4,7 @@
 
 Roll B: Turundus ja müügikanalid
 
-### Töö eesmärk
+#### Töö eesmärk
 
 Analüüsida UrbanStyle'i müügikanaleid ja klientide registreerumisi Power BI abil. Eesmärk oli luua interaktiivne juhtimislaud, mis annab ülevaate olulisematest ärinäitajatest ning aitab teha andmepõhiseid otsuseid.
 
