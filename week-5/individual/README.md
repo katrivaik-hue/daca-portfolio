@@ -64,3 +64,9 @@ Probleemi lahendamiseks:
 - Lõin kuupõhise pideva ajatelje.
 
 Lisaks sain praktilise kogemuse Power BI uuendatud visualiseeringute ja kujundusseadistustega.
+
+## Failid
+
+
+
+[Tiimitöö slaidid](https://docs.google.com/presentation/d/1GAFoW5V17czYVwWCB2A78J3brojfkoeCm3aXFH7U_Yk/edit?slide=id.p2#slide=id.p2)
