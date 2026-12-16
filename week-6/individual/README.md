@@ -18,3 +18,7 @@ Dashboard sisaldab:
 - TOP 5 toodet müügikäibe järgi.
 - Klientide jaotust lojaalsustasemete järgi.
 - Aastafiltrit, annotatsioone ja keskmise kuukäibe viitejoont.
+
+## Väljakutsed ja õpikogemus
+
+Kõige rohkem väljakutseid pakkusid Power BI annotatsioonide loomine ja KPI-de dünaamiliste kasvunäitajate seadistamine. Õppisin paremini mõistma visuaalse hierarhia ja andmelugude jutustamise põhimõtteid ning tegema kujundusotsuseid, mis aitavad olulisi tulemusi selgemalt esile tuua.
