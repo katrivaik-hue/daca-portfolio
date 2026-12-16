@@ -1,1 +1,20 @@
+# Week 6 - Power BI dashboard
+## Minu roll
 
+Roll A: Tallinna kaupluse analüüs
+
+## Töö eesmärk
+
+Analüüsida UrbanStyle'i Tallinna kaupluse müügitulemusi, tooteid ja kliendisegmente Power BI abil. Eesmärk oli luua interaktiivne juhtimislaud, mis lisaks ärinäitajatele selgitab nende tähendust ning toetab turundusjuhi andmepõhiseid otsuseid.
+
+## Andmete analüüs ja visualiseerimine
+
+Kasutasin 5. nädalal loodud Power BI andmemudelit ja täiendasin seda DAX-mõõdikutega, et võrrelda 2023. ja 2024. aasta tulemusi.
+
+Dashboard sisaldab:
+
+- Müügikäibe, tellimuste arvu ja keskmise tellimuse väärtuse KPI-sid koos aastase muutusega.
+- Müügikäibe trendi kuude lõikes.
+- TOP 5 toodet müügikäibe järgi.
+- Klientide jaotust lojaalsustasemete järgi.
+- Aastafiltrit, annotatsioone ja keskmise kuukäibe viitejoont.
