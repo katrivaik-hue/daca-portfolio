@@ -23,6 +23,8 @@ Dashboard sisaldab:
 
 Kõige rohkem väljakutseid pakkusid Power BI annotatsioonide loomine ja KPI-de dünaamiliste kasvunäitajate seadistamine. Õppisin paremini mõistma visuaalse hierarhia ja andmelugude jutustamise põhimõtteid ning tegema kujundusotsuseid, mis aitavad olulisi tulemusi selgemalt esile tuua.
 
-## Tiimitöö link
+## Failid
+
+![Dashboard](dashboard_week6.jpg)
 
 [Tiimitöö link]()
